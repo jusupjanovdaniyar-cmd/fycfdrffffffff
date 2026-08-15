@@ -1052,6 +1052,7 @@ footer .logo {
 
     .book-grid,
     .category-grid {
+        display: flex;
         grid-template-columns: 1fr;
     }
 
